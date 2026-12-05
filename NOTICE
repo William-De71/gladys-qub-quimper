@@ -1,0 +1,17 @@
+Gladys QUB Quimper integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of QUB, the public transport of Quimper
+Bretagne Occidentale (operated by RATP Dev), published on
+https://transport.data.gouv.fr/datasets/horaires-theoriques-et-du-reseau-de-transports-qub-transports-urbains-de-quimper-bretagne-occidentale
+under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/. Source: QUB, Quimper
+Bretagne Occidentale. The widgets show the source (QUB) and the time of each
+reading. The files under test/fixtures are extracts of these data, kept under
+the same licence (ODbL 1.0, share-alike).
+
+This community integration is not affiliated with, endorsed or sponsored by
+QUB, RATP Dev or Quimper Bretagne Occidentale.

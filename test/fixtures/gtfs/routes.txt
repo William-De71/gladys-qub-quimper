@@ -1,0 +1,61 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color,route_sort_order
+QCIT,30,"QUB CITY","Salle de l'Eau Blanche - Multiplexe",,3,a5cf4e,FFFFFF,1
+A,30,A,"Kerjestin-Ergué-Armel Bourg/Petit Guelen",,3,FECC00,000000,2
+B,30,B,"Université / Moulin des Landes - Gourvily",,3,E30613,FFFFFF,3
+C,30,C,"Saint Jean-Baptiste - Kervalguen",,3,951B81,FFFFFF,4
+1,30,1,"Prat ar Rouz - Gourvily",,3,B18168,FFFFFF,5
+2,30,2,"Mercoeur - Kerlagatu",,3,F27FB2,000000,6
+3,30,3,"Ergué-Gabéric Bourg - Quimper Centre-ville",,3,00aeb3,FFFFFF,7
+4,30,4,"Kerlic - Ty Bos",,3,009640,FFFFFF,8
+5,30,5,"Moulin Vert - Petit Guélen/ZA Petit Guélen",,3,5DCCEF,000000,9
+6,30,6,"Pluguffan Andrieux - Ergué-Gabéric Lestonan",,3,374e59,FFFFFF,10
+7,30,7,"Plomelin Kerveo - Quimper Centre-ville",,3,cd8d6b,000000,11
+10,30,10,"Quimper Rue du Parc - Locronan par Plogonnec",,3,F5B5D3,000000,12
+11,30,11,"Quimper Résistance - Guengat par Plonéis",,3,c21b57,FFFFFF,13
+12,30,12,"Briec Lumunoc'h - Quimper",,3,407c94,FFFFFF,14
+13,30,13,"Quimper Place de la T.A - Plogonnec Keryouen",,3,f7941d,000000,15
+14,30,14,"ZA Cuzon - Quimper Centre-ville",,3,0090d6,FFFFFF,16
+15,30,15,"Quimper Place de la T.A - Quéménéven Saint-Albin",,3,04b49d,000000,17
+16,30,16,"Edern - Briec - Landrévarzec - Quimper",,3,da58a0,FFFFFF,18
+17,30,17,"Edern - Landudal - Langolen - Ergué-Gabéric - Quimper",,3,ebe956,000000,19
+D1,30,D1,"Rue du Parc - Petit Guelen",,3,E60F75,FFFFFF,20
+D2,30,D2,"Résistance - Université",,3,C7D64F,000000,21
+D3,30,D3,"Rue du Parc - Gourvily",,3,F39200,000000,22
+D4,30,D4,"Gare - Ergué Armel Bourg",,3,0069B4,FFFFFF,23
+P10,30,P10,"Quimper Lycée Chaptal - Quimper Résistance",,3,b18168,FFFFFF,25
+P20,30,P20,"Quimper IUT - Quimper Kerlagatu",,3,ec619f,FFFFFF,26
+P30,30,P30,"Ergué-Gabéric Place an Dans - Quimper Tourbie",,3,59c6f2,000000,27
+P32,30,P32,"Quimper Tourbie - Ergué-Gabéric Garsalec",,3,005478,FFFFFF,28
+P33,30,P33,"Hent Coz - Zone d'Echanges",,3,F39200,FFFFFF,29
+P60,30,P60,"Pluguffan ZI Sud - Quimper IUT",,3,3f4e54,FFFFFF,30
+P61,30,P61,"Pluguffan Ti Lipig - Quimper Centre-ville",,3,951b81,FFFFFF,31
+P62,30,P62,"Quimper Tourbie - Ergué-Gabéric Lestonan",,3,B1016C,FFFFFF,32
+P63,30,P63,"Quimper Tourelle - Ergué-Gabéric Lestonan",,3,C8D401,000000,33
+P70,30,P70,"Plomelin Saint Roch - Quimper Place de la Tour d'Auvergne",,3,c6452d,FFFFFF,34
+P71,30,P71,"Plomelin Ber ar Rip/Kerbenez - Quimper Centre-ville",,3,96c11f,000000,35
+P100,30,P100,"Quéménéven - Locronan - Plogonnec - Rdpt de Kermoysan",,3,f5b5d3,000000,36
+P110,30,P110,"Plonéis Croix Rouge - Quimper Centre-ville",,3,ffdd00,000000,37
+P111,30,P111,"Guengat Kerustans - Quimper Centre-ville",,3,005caa,FFFFFF,38
+P120,30,P120,"Quimper Tourbie - Briec Collèges",,3,96c11f,000000,39
+P122,30,P122,"Ty Marie - Briec Collèges",,3,59c6f2,000000,40
+P123,30,P123,"Ty Sanquer - Briec Collèges",,3,688816,FFFFFF,41
+P124,30,P124,"Quimper Piscine Kerlan Vian - Edern Bourg",,3,7C6FB0,FFFFFF,42
+P140,30,P140,"Quimper Centre-ville - CFA Cuzon",,3,0086cd,FFFFFF,43
+P141,30,P141,"Quimper Stangala -  Quimper Rue du Parc",,3,688816,FFFFFF,44
+P160,30,P160,"Quimper Piscine Kerlan Vian",,3,9C1254,FFFFFF,45
+P161,30,P161,"Landrévarzec Moulin du Lay - Briec - Quimper Lycée Thépot",,3,fbb900,000000,46
+P162,30,P162,"Edern La Petite Boissière - Briec Collèges",,3,ffdd00,000000,47
+P164,30,P164,"Briec Kerforn - Briec Collèges",,3,e30613,FFFFFF,48
+P165,30,P165,"Landrévarzec Pen ar Prat - Briec Collèges",,3,1d1d1b,FFFFFF,49
+P171,30,P171,"Landudal Kervouzien - Briec Collèges",,3,cb6c00,FFFFFF,50
+P172,30,P172,"Briec Collèges - Langolen Bourg",,3,f39200,FFFFFF,51
+P173,30,P173,"Briec Collèges - Ergué-Gabéric Pen Carn",,3,C6452D,FFFFFF,52
+P174,30,P174,"Briec Collèges - Ergué-Gabéric Lezebel",,3,5F6100,FFFFFF,53
+PCFA,30,PCFA,"Quimper Moulin des Landes - Quimper Gare Routière",,3,BD7764,FFFFFF,54
+943,30,943,"BreizhGo Quimper Centre-ville - Kervao",,3,9D9D9C,FFFFFF,55
+951,30,951,"BreizhGo Quimper Centre-ville - Plonéis Centre",,3,9D9D9C,FFFFFF,56
+953,30,953,"BreizhGo Quimper Centre-ville - Pluguffan",,3,9D9D9C,FFFFFF,57
+S1,30,S1,"Salle de l'eau Blanche - Prat Maria Bénodet",,3,E22D83,000000,59
+S2,30,S2,"Salle de l'eau Blanche - Kervilien",,3,EF9736,000000,60
+S3,30,S3,"Salle de l'eau Blanche - Moulin Vert",,3,209C53,000000,61
+S4,30,S4,"Salle de l'eau Blanche - Kervalguen",,3,2856A2,000000,62
